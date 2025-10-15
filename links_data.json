@@ -1,0 +1,125 @@
+{
+  "generated_from": "業務で必要なファイル・リンクまとめ.xlsx",
+  "categories": [
+    "その他",
+    "メンター",
+    "レク",
+    "勉強会",
+    "勤怠チェック"
+  ],
+  "links": [
+    {
+      "name": "写真格納先",
+      "url": "https://drive.google.com/drive/folders/1egACmg_XMEBBB3uOArLqFMDoiDU50YLv",
+      "category": "その他",
+      "desc": "自分ページ用の社員の写真格納場所",
+      "owner": "core"
+    },
+    {
+      "name": "資格支援について",
+      "url": "https://drive.google.com/drive/folders/1_1MAYf4QkYXu88IQVYdOqT3xnGwmU2LY",
+      "category": "その他",
+      "desc": "資格手当の対象についての説明",
+      "owner": "core"
+    },
+    {
+      "name": "yyyy年m月_社員番号_氏名",
+      "url": "https://docs.google.com/spreadsheets/d/1_WmJJt7fu-pqwQywfzMOvdJ9wsNJ_Xit6rtTg7nyR6Y/edit?gid=252357408#gid=252357408&fvid=1373226955",
+      "category": "メンター",
+      "desc": "メンター用の記録シート",
+      "owner": "Core"
+    },
+    {
+      "name": "【2025年】メンター管理表",
+      "url": "https://docs.google.com/spreadsheets/d/1agWW5s_LH3WplgSFtYBndx67snFAFEwYcaHz4RKvMyU/edit?gid=1526183721#gid=1526183721",
+      "category": "メンター",
+      "desc": "メンターの管理表",
+      "owner": "Core"
+    },
+    {
+      "name": "事前質問例.txt",
+      "url": "https://docs.google.com/document/d/12qRK3S2jZRX-3oDGja3W9gy1FHfusoFm6ANSAU84FY0/edit?tab=t.0",
+      "category": "メンター",
+      "desc": "メンターを行う際に事前にチャットで対象者に確認すること",
+      "owner": "Core"
+    },
+    {
+      "name": "面談シート作成ツール",
+      "url": "https://n8n-b75a.onrender.com/form/7f6e317b-f433-4a54-8f9b-fef1e6dafa68",
+      "category": "メンター",
+      "desc": "表示された画面にて対象社員の社員番号を入力すれば以下にシートが作成される\n　https://drive.google.com/drive/u/0/folders/1tyqAtZToUV_pTT-3GqyIXK6cHwevv_MR",
+      "owner": "Core"
+    },
+    {
+      "name": "2Gレク議事録",
+      "url": "https://docs.google.com/spreadsheets/d/1LkwZiGPWclTXr5R4bhOsgLAb1ILDySb1r-kmhzHYOZk/edit?gid=790013724#gid=790013724",
+      "category": "レク",
+      "desc": "レクチームMTGの議事録",
+      "owner": "レクチーム"
+    },
+    {
+      "name": "【2025年度】レク予算管理",
+      "url": "https://docs.google.com/spreadsheets/d/114L9aolbWyafiGcLMaYPmEwfpEiQbPpElTwjrar_bk0/edit?gid=0#gid=0",
+      "category": "レク",
+      "desc": "2025年度のレクの予算を管理",
+      "owner": "レクチーム"
+    },
+    {
+      "name": "レク内容テンプレ",
+      "url": "https://docs.google.com/spreadsheets/d/1jigSXbGR8yy1m1xFHRKAeHLRYeGE5Bl13l-BKj025NY/edit?gid=129422600#gid=129422600",
+      "category": "レク",
+      "desc": "レクチームの管理用テンプレ",
+      "owner": "レクチーム"
+    },
+    {
+      "name": "CCNA復習会_開催用",
+      "url": "https://drive.google.com/drive/u/0/folders/1n3SnZ_kG3HCqhLEPKIrdYYSyNUDGg47A",
+      "category": "勉強会",
+      "desc": "CCNA復習勉強会用の第1~3回分の資料を格納",
+      "owner": "勉強会チーム"
+    },
+    {
+      "name": "【2025年度】勉強会_参加者管理",
+      "url": "https://docs.google.com/spreadsheets/d/1SKVKUzyfF7I7kTNxkvfbg1jENrQH9NxoFgXL6m9ynnM/edit?gid=1363601390#gid=1363601390",
+      "category": "勉強会",
+      "desc": "2025年度の勉強会参加者管理シート",
+      "owner": "勉強会チーム"
+    },
+    {
+      "name": "バケトレID",
+      "url": "https://docs.google.com/document/d/1YKXU7p_9nCFy_WrpKb1nD-LUcCvHQtfYnMwBMizVtcE/edit?tab=t.0",
+      "category": "勉強会",
+      "desc": "パケトレ使用時にログインを求められた際のID/PW",
+      "owner": "勉強会チーム"
+    },
+    {
+      "name": "社内試験勉強会周知文",
+      "url": "https://docs.google.com/document/d/17ESFNm2FoSvJetqZDDmcIp-57TFhWEyfB427fLTReNk/edit?tab=t.0",
+      "category": "勉強会",
+      "desc": "社内試験各回案内および人数集計テンプレ",
+      "owner": "勉強会チーム"
+    },
+    {
+      "name": "社内試験対策勉強会_開催用",
+      "url": "https://drive.google.com/drive/u/0/folders/1U3OnnS23SdT5E3FXo-CHgrvvlb9_l1CQ",
+      "category": "勉強会",
+      "desc": "社内試験用の第1~6回分の資料を格納",
+      "owner": "勉強会チーム"
+    },
+    {
+      "name": "社内試験対策問題_配布用",
+      "url": "https://drive.google.com/drive/u/0/folders/1QAetIZhYW77RVq5t6-CN76D6Jht5MA45",
+      "category": "勉強会",
+      "desc": "社内試験受験者に対策として配布する問題（95%以上は取れるように）",
+      "owner": "勉強会チーム"
+    },
+    {
+      "name": "00_2G社員管理表",
+      "url": "https://docs.google.com/spreadsheets/d/1t8GUVyIdFX6AUTJloUIShbUGpKa7D2-Pu2L_iCCtRXE/edit?gid=467279470#gid=467279470",
+      "category": "勤怠チェック",
+      "desc": "勤怠未入力者にチェックを付ける（月半ば、月末）",
+      "owner": "core"
+    }
+  ],
+  "version": "v2.3"
+}
